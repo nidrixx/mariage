@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Steven &amp; Dylan — Leur Histoire</title>
+<meta name="description" content="L'histoire de Steven & Dylan, racontée par Tim : de sa naissance à Valenciennes jusqu'au grand oui du 19 août 2028." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== Décor de fond ===== -->
+<div class="aurora" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ===== HEADER ===== -->
+<header id="header">
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="Accueil">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8Z"></path>
+        </svg>
+      </span>
+      <span class="logo-text">Steven <span class="amp">&amp;</span> Dylan</span>
+    </a>
+
+    <div class="nav-actions">
+      <button class="btn btn-primary" id="navDiapo">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+        Lancer la diapo
+      </button>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#histoire">Notre histoire</a>
+    <a href="#diaporama">Le diaporama</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="container">
+      <div class="pill reveal">
+        <span class="pill-tag">Noces</span>
+        <span id="pillDate">—</span>
+      </div>
+
+      <h1 class="reveal">
+        <span id="heroNames">Steven &amp; Dylan</span><br />
+        <span class="grad">Leur histoire en images.</span>
+      </h1>
+
+      <p class="lead reveal">
+        Raconté par Tim — un voyage à travers une histoire qui parcourt l'enfance
+        jusqu'à aujourd'hui, ton mariage, en passant par des délires et nos moments
+        de complicité. Alors que tout commence dans tes bras, mon parrain.
+      </p>
+
+      <!-- Compte à rebours -->
+      <div class="countdown reveal" id="countdown" aria-label="Compte à rebours avant le mariage">
+        <div class="cd-box"><span class="cd-num" id="cdDays">—</span><span class="cd-lbl">Jours</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdHours">—</span><span class="cd-lbl">Heures</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdMins">—</span><span class="cd-lbl">Minutes</span></div>
+        <div class="cd-box"><span class="cd-num" id="cdSecs">—</span><span class="cd-lbl">Secondes</span></div>
+        <p class="cd-caption" id="cdCaption">—</p>
+      </div>
+
+      <!-- Stats -->
+      <div class="stats reveal">
+        <div class="stat"><div class="num" id="statDays">—</div><div class="lbl">Jours depuis le oui</div></div>
+        <div class="stat"><div class="num" id="statPhotos">—</div><div class="lbl">Photos en diapo</div></div>
+        <div class="stat"><div class="num" id="statChapters">—</div><div class="lbl">Chapitres de vie</div></div>
+        <div class="stat"><div class="num">∞</div><div class="lbl">Souvenirs à venir</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HISTOIRE ===== -->
+  <section id="histoire" class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Notre histoire</span>
+        <h2>Ma naissance, leur amour,<br />jusqu'au grand oui.</h2>
+        <p>Le récit de Tim : de mes premiers jours à Valenciennes jusqu'au mariage de Steven &amp; Dylan.</p>
+      </div>
+
+      <div class="timeline" id="timeline"><!-- rendu par app.js --></div>
+    </div>
+  </section>
+
+  <!-- ===== DIAPORAMA ===== -->
+  <section id="diaporama">
+    <div class="container">
+      <div class="diapo-final reveal">
+        <h2>Et maintenant,<br />la séance commence.</h2>
+        <p>Toutes les photos défilent en plein écran, chacune accompagnée
+           de sa phrase qui apparaît doucement. Bonne soirée…</p>
+        <button class="btn btn-primary btn-lg" id="finalDiapo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+          Lancer le diaporama
+        </button>
+        <p class="hero-note">Espace = pause · Échap = quitter · Flèches = avancer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta-box reveal">
+        <h2>On se voit le jour J ?</h2>
+        <p id="ctaText">—</p>
+        <p class="hero-note">Offert avec ♥ par Tim — le filleul de Dylan</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="logo">
+          <span class="logo-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8Z"></path></svg>
+          </span>
+          <span class="logo-text">Steven <span class="amp">&amp;</span> Dylan</span>
+        </a>
+        <p>L'histoire de Steven &amp; Dylan, de la naissance de Tim jusqu'au grand oui du 19 août 2028. Racontée et illustrée par leurs photos.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Le site</h4>
+        <ul>
+          <li><a href="#histoire">Notre histoire</a></li>
+          <li><a href="#diaporama">Le diaporama</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Le mariage</h4>
+        <ul>
+          <li><span style="color:var(--gold);font-weight:600">19 août 2028</span></li>
+          <li><a href="#top">Accueil</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Pratique</h4>
+        <ul>
+          <li><a href="#" id="footDiapo">Lancer la diapo</a></li>
+          <li><a href="#diaporama">Le diaporama</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Steven &amp; Dylan. Tous droits réservés.</span>
+      <div class="links"><span>Avec ♥</span></div>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== OVERLAY DIAPORAMA PLEIN ÉCRAN ===== -->
+<div class="viewer" id="viewer" hidden aria-modal="true" role="dialog">
+  <div class="viewer-bg"></div>
+  <img class="viewer-img" id="viewerImg" alt="" />
+  <video class="viewer-img" id="viewerVideo" playsinline hidden></video>
+  <div class="viewer-caption" id="viewerCaption"></div>
+  <div class="viewer-counter" id="viewerCounter"></div>
+
+  <div class="viewer-progress"><div class="viewer-progress-bar" id="viewerProgress"></div></div>
+
+  <button class="vbtn vclose" id="viewerClose" aria-label="Fermer">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"></path></svg>
+  </button>
+  <button class="vbtn vprev" id="viewerPrev" aria-label="Photo précédente">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg>
+  </button>
+  <button class="vbtn vnext" id="viewerNext" aria-label="Photo suivante">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg>
+  </button>
+
+  <div class="viewer-controls">
+    <button class="ctrl" id="viewerPlay" aria-label="Lecture / pause">
+      <svg class="ic-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
+      <svg class="ic-pause" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" hidden><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>
+    </button>
+    <button class="ctrl" id="viewerSpeed">×1</button>
+    <span class="ctrl-label" id="viewerMode">Diaporama</span>
+    <label class="ctrl audio" title="Musique">
+      <input type="checkbox" id="viewerAudio" checked />
+      <span>🎵 Musique</span>
+    </label>
+  </div>
+</div>
+
+<audio id="bgAudio" loop preload="none">
+  <source src="photos/musique.mp3" type="audio/mpeg" />
+</audio>
+
+<script src="photos.js"></script>
+<script src="contenu.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
